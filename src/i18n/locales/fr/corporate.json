@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "title": "Solutions data pour entreprises, ONG et institutions | Eden Datawize",
+    "description": "Formations sur mesure en Data Analytics, Power BI, Business Intelligence, MEAL et suivi-évaluation pour entreprises, ONG, institutions et organisations internationales en Afrique."
+  },
+  "hero": {
+    "title": "Faites monter votre organisation en compétence data",
+    "description": "Eden Datawize conçoit des parcours de formation sur mesure pour les entreprises, ONG, institutions publiques, établissements d'enseignement et organisations internationales.",
+    "cta": "Demander un devis"
+  },
+  "audiences": {
+    "title": "Nous accompagnons",
+    "items": {
+      "companies": "Entreprises",
+      "ngos": "ONG",
+      "public": "Administrations et institutions publiques",
+      "education": "Établissements d'enseignement",
+      "international": "Organisations internationales"
+    }
+  },
+  "offerings": {
+    "title": "Nos prestations",
+    "description": "Des formations et un accompagnement conçus autour de vos enjeux data.",
+    "items": {
+      "custom": { "title": "Formations sur mesure", "description": "Un programme conçu à partir de vos objectifs et de votre secteur." },
+      "intraCompany": { "title": "Formations intra-entreprise", "description": "Des sessions dédiées à vos équipes, sur site ou en ligne." },
+      "upskilling": { "title": "Montée en compétences", "description": "Des parcours progressifs pour renforcer durablement vos équipes." },
+      "analytics": { "title": "Data Analytics", "description": "Analyse et exploitation de vos données pour la prise de décision." },
+      "powerbi": { "title": "Power BI", "description": "Conception de rapports et modèles de données performants." },
+      "dashboards": { "title": "Tableaux de bord", "description": "Des outils de pilotage clairs pour vos indicateurs clés." },
+      "bi": { "title": "Business Intelligence", "description": "Architecture et gouvernance de vos données décisionnelles." },
+      "dataQuality": { "title": "Qualité des données", "description": "Méthodes et outils pour fiabiliser vos données." },
+      "automation": { "title": "Automatisation du reporting", "description": "Gagnez du temps grâce à des rapports automatisés et fiables." },
+      "statistics": { "title": "Analyse statistique", "description": "Des méthodes rigoureuses pour interpréter vos données." },
+      "meal": { "title": "MEAL", "description": "Suivi, évaluation, redevabilité et apprentissage pour vos projets." },
+      "evaluation": { "title": "Suivi-évaluation", "description": "Mise en place de systèmes de suivi-évaluation robustes." },
+      "strategy": { "title": "Conseil en stratégie data", "description": "Un accompagnement pour structurer votre feuille de route data." },
+      "teamSupport": { "title": "Accompagnement des équipes", "description": "Un appui continu à vos équipes sur le terrain." },
+      "coaching": { "title": "Coaching", "description": "Un accompagnement individuel pour vos collaborateurs clés." }
+    }
+  },
+  "form": {
+    "title": "Demander un devis",
+    "description": "Décrivez votre besoin, notre équipe vous recontacte rapidement avec une proposition adaptée.",
+    "organizationName": "Nom de l'organisation",
+    "sector": "Secteur d'activité",
+    "contactName": "Nom du responsable",
+    "position": "Fonction",
+    "need": "Besoin en formation",
+    "needPlaceholder": "Décrivez votre besoin, vos objectifs...",
+    "participants": "Nombre de participants",
+    "skillsNeeded": "Compétences recherchées",
+    "preferredFormat": "Format souhaité",
+    "preferredLanguage": "Langue souhaitée",
+    "timeline": "Calendrier souhaité",
+    "budget": "Budget indicatif (facultatif)",
+    "attachment": "Document joint (facultatif)",
+    "comments": "Commentaires",
+    "submit": "Envoyer la demande"
+  }
+}

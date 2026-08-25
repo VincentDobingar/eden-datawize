@@ -1,0 +1,190 @@
+{
+  "brand": {
+    "name": "Eden Datawize",
+    "slogan": "Transform Data. Empower Decisions."
+  },
+  "skipToContent": "Skip to main content",
+  "nav": {
+    "home": "Home",
+    "courses": "Courses",
+    "corporate": "Corporate Solutions",
+    "resources": "Resources",
+    "about": "About",
+    "contact": "Contact",
+    "trainers": "Trainers",
+    "impact": "Impact",
+    "blog": "Blog",
+    "faq": "FAQ",
+    "sessions": "Session Calendar",
+    "events": "Events",
+    "enrollNow": "Enroll Now",
+    "login": "Log in",
+    "learnerSpace": "Learner Space",
+    "menu": "Menu",
+    "closeMenu": "Close menu"
+  },
+  "lang": {
+    "switchTo": "Passer en français",
+    "fr": "Français",
+    "en": "English",
+    "selectLanguage": "Select language"
+  },
+  "buttons": {
+    "discoverCourses": "Explore our courses",
+    "trainYourTeam": "Train your team",
+    "viewProgram": "View course",
+    "learnMore": "Learn more",
+    "enroll": "Enroll now",
+    "joinWaitlist": "Join the waitlist",
+    "downloadBrochure": "Download brochure",
+    "requestInfo": "Request more information",
+    "requestQuote": "Request a quote",
+    "requestCorporateTraining": "Request corporate training",
+    "share": "Share",
+    "subscribe": "Subscribe",
+    "send": "Send",
+    "submit": "Submit",
+    "continue": "Continue",
+    "back": "Back",
+    "seeAll": "See all",
+    "readMore": "Read more",
+    "viewDetails": "View details",
+    "filter": "Filter",
+    "reset": "Reset",
+    "apply": "Apply",
+    "close": "Close",
+    "confirm": "Confirm"
+  },
+  "status": {
+    "openEnrollment": "Enrollment open",
+    "comingSoon": "Coming soon",
+    "full": "Full",
+    "waitlist": "Waitlist",
+    "onDemand": "On-demand training"
+  },
+  "level": {
+    "beginner": "Beginner",
+    "intermediate": "Intermediate",
+    "advanced": "Advanced",
+    "allLevels": "All levels"
+  },
+  "format": {
+    "inPerson": "In person",
+    "virtual": "Virtual classroom",
+    "elearning": "E-learning",
+    "hybrid": "Hybrid",
+    "corporate": "Corporate training",
+    "coaching": "One-on-one coaching",
+    "online": "Online"
+  },
+  "language": {
+    "fr": "French",
+    "en": "English",
+    "bilingual": "Bilingual FR/EN"
+  },
+  "forms": {
+    "firstName": "First name",
+    "lastName": "Last name",
+    "gender": "Gender (optional)",
+    "email": "Email address",
+    "phone": "Phone number",
+    "country": "Country",
+    "city": "City",
+    "organization": "Organization",
+    "position": "Position",
+    "sector": "Industry / sector",
+    "message": "Message",
+    "subject": "Subject",
+    "requestType": "Request type",
+    "consent": "I agree that my data will be used in accordance with the privacy policy.",
+    "newsletterConsent": "I agree to receive news and course updates from Eden Datawize by email.",
+    "required": "This field is required.",
+    "invalidEmail": "Invalid email address.",
+    "optional": "optional",
+    "selectPlaceholder": "Select...",
+    "successTitle": "Thank you, your request has been sent.",
+    "successBody": "Our team will get back to you as soon as possible.",
+    "errorTitle": "Something went wrong.",
+    "errorBody": "Please try again or contact us directly.",
+    "referenceLabel": "Reference"
+  },
+  "newsletter": {
+    "title": "Stay informed",
+    "description": "Get new courses, open seats and data resources straight to your inbox.",
+    "placeholder": "Your email address",
+    "firstNamePlaceholder": "First name (optional)",
+    "cta": "Subscribe",
+    "unsubscribe": "Unsubscribe at any time."
+  },
+  "priorityCountries": {
+    "td": "Chad",
+    "rw": "Rwanda"
+  },
+  "countries": {
+    "td": "Chad",
+    "rw": "Rwanda",
+    "cm": "Cameroon",
+    "sn": "Senegal",
+    "ci": "Côte d'Ivoire",
+    "cd": "Democratic Republic of the Congo",
+    "cg": "Congo-Brazzaville",
+    "ke": "Kenya",
+    "ng": "Nigeria",
+    "za": "South Africa",
+    "bj": "Benin",
+    "tg": "Togo",
+    "ml": "Mali",
+    "ne": "Niger",
+    "ga": "Gabon",
+    "ug": "Uganda",
+    "fr": "France",
+    "be": "Belgium",
+    "ca": "Canada",
+    "other": "Other country"
+  },
+  "currency": {
+    "XAF": "CFA Franc (XAF)",
+    "RWF": "Rwandan Franc (RWF)",
+    "USD": "US Dollar (USD)",
+    "EUR": "Euro (EUR)"
+  },
+  "footer": {
+    "about": "Eden Datawize equips professionals, students and organisations across Africa with practical skills in data analytics, statistics, Business Intelligence, Data Science and artificial intelligence.",
+    "navigationTitle": "Navigation",
+    "coursesTitle": "Courses",
+    "resourcesTitle": "Resources",
+    "contactTitle": "Contact",
+    "legalTitle": "Legal",
+    "followUs": "Follow us",
+    "priorityMarkets": "Priority markets",
+    "priorityMarketsNote": "Eden Datawize supports learners and organisations across Africa, with Chad and Rwanda as priority markets.",
+    "onlineNote": "Online courses accessible from anywhere in Africa and the diaspora.",
+    "rightsReserved": "All rights reserved.",
+    "legalLinks": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms and Conditions",
+      "enrollment": "Enrollment Terms",
+      "cancellation": "Cancellation Policy",
+      "refund": "Refund Policy",
+      "cookies": "Cookie Policy",
+      "legalNotice": "Legal Notice"
+    }
+  },
+  "placeholder": {
+    "toComplete": "To be completed"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The page you are looking for does not exist or has been moved.",
+    "cta": "Back to homepage"
+  },
+  "misc": {
+    "startingFrom": "starting from",
+    "spotsLeft": "spots left",
+    "duration": "Duration",
+    "nextSession": "Next session",
+    "trainer": "Trainer",
+    "certificate": "Certificate",
+    "category": "Category"
+  }
+}

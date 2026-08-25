@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "title": "Contact | Eden Datawize",
+    "description": "Get in touch with Eden Datawize for any question about our courses, corporate solutions or partnerships."
+  },
+  "hero": {
+    "title": "Contact us",
+    "description": "A question about a course, a quote, a partnership? Our team responds quickly."
+  },
+  "info": {
+    "title": "Contact details",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "address": "Head office address",
+    "remote": "Remote services available across Africa",
+    "hours": "Hours",
+    "hoursValue": "8:00 AM – 5:00 PM",
+    "phoneValues": ["+250 798 697 010", "+235 63 04 34 34"],
+    "whatsappValues": ["+250 798 697 010", "+235 63 04 34 34"],
+    "emailValue": "info@eden-datawize.com",
+    "addressValue": "Kigali, Rwanda"
+  },
+  "form": {
+    "title": "Send us a message",
+    "requestTypeOptions": {
+      "general": "General question",
+      "course": "A course",
+      "corporate": "Corporate solution",
+      "partnership": "Partnership",
+      "support": "Support / learner space",
+      "other": "Other"
+    }
+  },
+  "quickFaq": {
+    "title": "Frequently asked questions",
+    "cta": "View full FAQ"
+  }
+}

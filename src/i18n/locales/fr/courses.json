@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "title": "Formations en data, Power BI, Python, SQL et Data Science | Eden Datawize",
+    "description": "Découvrez le catalogue des formations Eden Datawize : analyse de données, statistiques, Excel avancé, Power BI, SQL, Python, Data Science et intelligence artificielle, au Tchad, au Rwanda et en ligne."
+  },
+  "hero": {
+    "title": "Nos formations",
+    "description": "Un catalogue complet pour développer vos compétences data, quel que soit votre niveau ou votre secteur."
+  },
+  "categories": {
+    "analytics": "Analyse de données",
+    "statistics": "Statistique",
+    "bi": "Business Intelligence",
+    "programming": "Programmation & bases de données",
+    "visualization": "Visualisation de données",
+    "dataScience": "Data Science",
+    "ai": "Intelligence artificielle",
+    "meal": "MEAL & suivi-évaluation"
+  },
+  "filters": {
+    "search": "Rechercher une formation",
+    "searchPlaceholder": "Ex. Power BI, Python, statistique...",
+    "domain": "Domaine",
+    "level": "Niveau",
+    "format": "Modalité",
+    "language": "Langue",
+    "duration": "Durée",
+    "country": "Pays",
+    "nextSessionOnly": "Prochaines sessions uniquement",
+    "onlineOnly": "Disponible en ligne",
+    "sortBy": "Trier par",
+    "sortDate": "Date",
+    "sortPrice": "Prix",
+    "sortPopularity": "Popularité",
+    "noResults": "Aucune formation ne correspond à votre recherche.",
+    "resultsCount": "{{count}} formation trouvée",
+    "resultsCount_other": "{{count}} formations trouvées"
+  },
+  "card": {
+    "from": "à partir de",
+    "priceOnRequest": "Prix sur demande",
+    "seats": "places disponibles",
+    "viewProgram": "Voir le programme"
+  },
+  "detail": {
+    "objectives": "Objectifs",
+    "audience": "Public cible",
+    "prerequisites": "Prérequis",
+    "skills": "Compétences acquises",
+    "program": "Programme détaillé",
+    "modules": "Modules",
+    "tools": "Outils utilisés",
+    "projects": "Projets pratiques",
+    "schedule": "Calendrier des sessions",
+    "trainer": "Formateur",
+    "price": "Tarif",
+    "certificate": "Certificat",
+    "seatsAvailable": "Places disponibles",
+    "faq": "Questions fréquentes",
+    "testimonials": "Témoignages",
+    "similarCourses": "Formations similaires",
+    "shareTitle": "Partager cette formation",
+    "downloadBrochure": "Télécharger la brochure",
+    "requestInfo": "Demander plus d'informations",
+    "requestCorporate": "Demander une formation en entreprise",
+    "certificateYes": "Certificat Eden Datawize délivré en fin de formation",
+    "backToCourses": "Retour au catalogue"
+  },
+  "notFound": {
+    "title": "Formation introuvable",
+    "body": "Cette formation n'existe pas ou n'est plus disponible."
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "disclaimer": "This content is a template provided for guidance only and must be validated by legal counsel before final publication.",
+  "lastUpdated": "Last updated",
+  "privacy": {
+    "meta": { "title": "Privacy Policy | Eden Datawize", "description": "How Eden Datawize collects, uses and protects your personal data." },
+    "title": "Privacy Policy",
+    "intro": "Eden Datawize places great importance on protecting the personal data of its learners, clients and partners.",
+    "sections": [
+      { "heading": "Data we collect", "body": "We collect the information you provide when enrolling, or making a contact or quote request (name, email, phone, country, organisation), as well as technical data related to site usage." },
+      { "heading": "Purpose of processing", "body": "Your data is used to manage your enrollments, communicate with you, improve our services and, with your consent, keep you informed of our news." },
+      { "heading": "Data sharing", "body": "Your data is never sold. It may be shared with our technical providers (hosting, payment) strictly for the purpose of delivering the service." },
+      { "heading": "Data retention", "body": "Your data is kept for as long as necessary for the purposes described, in accordance with applicable regulations." },
+      { "heading": "Your rights", "body": "You have the right to access, rectify, delete and object to the processing of your personal data. [To be completed: contact details for exercising your rights]" },
+      { "heading": "Security", "body": "We implement technical and organisational measures to protect your data against unauthorised access." }
+    ]
+  },
+  "terms": {
+    "meta": { "title": "Terms and Conditions | Eden Datawize", "description": "Terms and conditions governing the use of Eden Datawize services." },
+    "title": "Terms and Conditions",
+    "intro": "These terms and conditions govern the use of the platform and services offered by Eden Datawize.",
+    "sections": [
+      { "heading": "Purpose", "body": "These terms govern access to and use of the Eden Datawize website and training services." },
+      { "heading": "Access to services", "body": "Access to certain services (learner space, enrollments) requires creating an account and accepting these terms." },
+      { "heading": "Intellectual property", "body": "Educational content, texts, visuals and materials published by Eden Datawize are protected by intellectual property law." },
+      { "heading": "Liability", "body": "Eden Datawize makes every effort to ensure the quality of its services without guaranteeing a specific outcome related to the use of skills acquired." },
+      { "heading": "Changes to these terms", "body": "Eden Datawize reserves the right to amend these terms; users will be informed of any changes." },
+      { "heading": "Governing law", "body": "[To be completed: governing law and competent jurisdiction]" }
+    ]
+  },
+  "enrollment": {
+    "meta": { "title": "Enrollment Terms | Eden Datawize", "description": "Terms applicable to enrolling in Eden Datawize courses." },
+    "title": "Enrollment Terms",
+    "intro": "These terms specify the conditions for enrolling in courses offered by Eden Datawize.",
+    "sections": [
+      { "heading": "Enrollment process", "body": "Enrollment is confirmed upon receipt of the completed form and, where applicable, payment or payment confirmation." },
+      { "heading": "Seat availability", "body": "Enrollments are processed subject to seat availability; a waitlist may be offered for full sessions." },
+      { "heading": "Required documents", "body": "Some courses may require additional documents. [To be completed]" },
+      { "heading": "Confirmation", "body": "An enrollment confirmation is sent by email with practical session details." }
+    ]
+  },
+  "cancellation": {
+    "meta": { "title": "Cancellation Policy | Eden Datawize", "description": "Conditions for cancelling an enrollment or training session." },
+    "title": "Cancellation Policy",
+    "intro": "This policy describes the conditions for cancelling an enrollment, whether by the learner or by Eden Datawize.",
+    "sections": [
+      { "heading": "Cancellation by the learner", "body": "[To be completed: deadlines and conditions for cancellation by the learner]" },
+      { "heading": "Cancellation or postponement by Eden Datawize", "body": "Eden Datawize may need to postpone or cancel a session (insufficient participants, force majeure). Affected learners will be notified as early as possible." },
+      { "heading": "Practical procedure", "body": "[To be completed: cancellation procedure]" }
+    ]
+  },
+  "refund": {
+    "meta": { "title": "Refund Policy | Eden Datawize", "description": "Refund conditions applicable to Eden Datawize courses." },
+    "title": "Refund Policy",
+    "intro": "This policy describes the conditions under which a refund may be granted.",
+    "sections": [
+      { "heading": "General refund conditions", "body": "[To be completed: refund conditions and timelines]" },
+      { "heading": "Session cancelled by Eden Datawize", "body": "If a session is cancelled by Eden Datawize, a full refund or transfer to a future session is offered." },
+      { "heading": "Processing time", "body": "[To be completed: refund processing time]" }
+    ]
+  },
+  "cookies": {
+    "meta": { "title": "Cookie Policy | Eden Datawize", "description": "How cookies are used on the Eden Datawize website." },
+    "title": "Cookie Policy",
+    "intro": "This policy explains how Eden Datawize uses cookies and similar technologies on its website.",
+    "sections": [
+      { "heading": "What is a cookie?", "body": "A cookie is a small file stored on your device when you visit a website." },
+      { "heading": "Cookies we use", "body": "We use cookies necessary for the site to function (language, session), as well as, where applicable, audience measurement cookies." },
+      { "heading": "Managing cookies", "body": "You can configure your browser to refuse cookies or to be notified before they are set." }
+    ]
+  },
+  "notice": {
+    "meta": { "title": "Legal Notice | Eden Datawize", "description": "Legal notice for the Eden Datawize website." },
+    "title": "Legal Notice",
+    "intro": "Legal information regarding the publisher and host of this website.",
+    "sections": [
+      { "heading": "Website publisher", "body": "Eden Datawize. [To be completed: legal form, registered address, registration number]" },
+      { "heading": "Publication director", "body": "[To be completed]" },
+      { "heading": "Hosting", "body": "[To be completed: hosting provider name and contact details]" },
+      { "heading": "Contact", "body": "[To be completed: legal contact email]" }
+    ]
+  }
+}

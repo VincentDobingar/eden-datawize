@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "title": "Eden Datawize — Data Analytics, Power BI & Data Science Training in Africa",
+    "description": "Eden Datawize trains professionals, students and organisations across Africa in data analytics, statistics, Excel, Power BI, SQL, Python, Data Science and AI. In person, online and tailored corporate programmes."
+  },
+  "announcement": {
+    "text": "",
+    "cta": "Learn more"
+  },
+  "hero": {
+    "eyebrow": "Data training & expertise across Africa",
+    "title": "Build the data skills transforming decisions across Africa.",
+    "description": "Eden Datawize equips professionals, students and organisations with practical skills in data analytics, statistics, Business Intelligence, Data Science and artificial intelligence.",
+    "ctaPrimary": "Explore our courses",
+    "ctaSecondary": "Train your team",
+    "badge": "Chad · Rwanda · Africa"
+  },
+  "stats": {
+    "title": "Eden Datawize at a glance",
+    "learners": "Learners trained",
+    "courses": "Courses offered",
+    "organizations": "Organisations supported",
+    "countries": "Countries represented",
+    "satisfaction": "Satisfaction rate",
+    "certifications": "Certifications issued"
+  },
+  "expertise": {
+    "title": "Our areas of expertise",
+    "description": "A complete skill set, from first-level analysis to applied artificial intelligence.",
+    "items": {
+      "training": { "title": "Data training", "description": "Structured learning paths from beginner to advanced level." },
+      "statistics": { "title": "Applied statistics", "description": "Statistical foundations for rigorous, reliable analysis." },
+      "analytics": { "title": "Data analytics", "description": "Advanced Excel, SQL and analytical methods for informed decisions." },
+      "visualization": { "title": "Data visualization", "description": "Building clear, useful and impactful dashboards." },
+      "bi": { "title": "Business Intelligence", "description": "Power BI and reporting architectures to drive performance." },
+      "dataScience": { "title": "Data Science", "description": "Python, R and modelling to extract value from data." },
+      "ai": { "title": "Artificial intelligence", "description": "Understanding and applying Machine Learning to real cases." },
+      "meal": { "title": "MEAL & monitoring-evaluation", "description": "Data quality and reporting for NGOs, projects and institutions." }
+    }
+  },
+  "featuredCourses": {
+    "title": "Popular courses",
+    "description": "A selection of our most-attended courses, in person, online or hybrid.",
+    "cta": "View all courses"
+  },
+  "whyUs": {
+    "title": "Why choose Eden Datawize",
+    "description": "A practical, results-oriented pedagogy designed for the African context.",
+    "items": {
+      "practical": { "title": "Practical approach", "description": "Real projects and use cases from the very first sessions." },
+      "trainers": { "title": "Experienced trainers", "description": "African experts combining professional practice and teaching skills." },
+      "context": { "title": "Adapted to the African context", "description": "Programmes designed for the realities of Chad, Rwanda and the continent." },
+      "support": { "title": "Personalised support", "description": "Individual follow-up before, during and after the course." },
+      "flexibility": { "title": "Flexibility", "description": "Formats and schedules adapted to professional constraints." },
+      "bilingual": { "title": "Bilingual courses", "description": "Instruction available in both French and English." },
+      "certification": { "title": "Certifications", "description": "A recognised certificate at the end of every course." },
+      "modes": { "title": "In person and online", "description": "Learn wherever you are, in the format that suits you." }
+    }
+  },
+  "deliveryModes": {
+    "title": "Our training formats",
+    "description": "Choose the format best suited to your organisation or your pace.",
+    "items": {
+      "inPerson": { "title": "In person", "description": "Classroom sessions at our partner training centres." },
+      "virtual": { "title": "Virtual classroom", "description": "Live remote sessions with real-time interaction." },
+      "elearning": { "title": "E-learning", "description": "Self-paced online modules." },
+      "hybrid": { "title": "Hybrid training", "description": "The best of in-person and remote learning combined." },
+      "corporate": { "title": "Corporate training", "description": "A tailored programme delivered within your organisation." },
+      "coaching": { "title": "One-on-one coaching", "description": "Personalised support for a specific goal." }
+    }
+  },
+  "process": {
+    "title": "How to enroll",
+    "description": "A simple five-step enrollment journey.",
+    "steps": {
+      "choose": { "title": "Choose a course", "description": "Browse our catalogue and find the programme that matches your goals." },
+      "session": { "title": "Select a session", "description": "Check the calendar and pick the date that works for you." },
+      "register": { "title": "Complete enrollment", "description": "Fill in your details in just a few minutes." },
+      "pay": { "title": "Make payment", "description": "Pay or confirm your payment using the available methods." },
+      "confirm": { "title": "Receive confirmation", "description": "Get your confirmation and practical details by email." }
+    }
+  },
+  "corporateTeaser": {
+    "title": "Corporate Solutions",
+    "description": "Companies, NGOs, public institutions, educational institutions and international organisations: we design tailored programmes to upskill your teams.",
+    "cta": "Discover our corporate solutions"
+  },
+  "testimonials": {
+    "title": "What our learners say",
+    "description": "[To be completed: authentic testimonials validated by Eden Datawize]",
+    "empty": "Learner testimonials will be published here soon."
+  },
+  "partners": {
+    "title": "Trusted by",
+    "empty": "[To be completed: list of validated partners]"
+  },
+  "africaReach": {
+    "title": "A pan-African reach",
+    "description": "Courses accessible in Chad, Rwanda and across Africa through our online and hybrid sessions.",
+    "priorityLabel": "Priority markets",
+    "onlineTitle": "Online courses",
+    "onlineDescription": "Join our virtual classrooms and e-learning modules from any African country or from the diaspora."
+  },
+  "resourcesTeaser": {
+    "title": "Data resources",
+    "description": "Articles, guides and webinars to keep learning.",
+    "cta": "Explore resources"
+  },
+  "finalCta": {
+    "title": "Ready to turn your data into better decisions?",
+    "ctaPrimary": "Explore our courses",
+    "ctaSecondary": "Train your team"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "brand": {
+    "name": "Eden Datawize",
+    "slogan": "Transformer les données. Éclairer les décisions."
+  },
+  "skipToContent": "Aller au contenu principal",
+  "nav": {
+    "home": "Accueil",
+    "courses": "Formations",
+    "corporate": "Solutions pour organisations",
+    "resources": "Ressources",
+    "about": "À propos",
+    "contact": "Contact",
+    "trainers": "Formateurs",
+    "impact": "Réalisations",
+    "blog": "Blog",
+    "faq": "FAQ",
+    "sessions": "Calendrier des sessions",
+    "events": "Événements",
+    "enrollNow": "S'inscrire",
+    "login": "Connexion",
+    "learnerSpace": "Espace apprenant",
+    "menu": "Menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "lang": {
+    "switchTo": "Switch to English",
+    "fr": "Français",
+    "en": "English",
+    "selectLanguage": "Choisir la langue"
+  },
+  "buttons": {
+    "discoverCourses": "Découvrir nos formations",
+    "trainYourTeam": "Former votre équipe",
+    "viewProgram": "Voir le programme",
+    "learnMore": "En savoir plus",
+    "enroll": "S'inscrire",
+    "joinWaitlist": "Rejoindre la liste d'attente",
+    "downloadBrochure": "Télécharger la brochure",
+    "requestInfo": "Demander plus d'informations",
+    "requestQuote": "Demander un devis",
+    "requestCorporateTraining": "Demander une formation en entreprise",
+    "share": "Partager",
+    "subscribe": "S'abonner",
+    "send": "Envoyer",
+    "submit": "Valider",
+    "continue": "Continuer",
+    "back": "Retour",
+    "seeAll": "Voir tout",
+    "readMore": "Lire la suite",
+    "viewDetails": "Voir les détails",
+    "filter": "Filtrer",
+    "reset": "Réinitialiser",
+    "apply": "Appliquer",
+    "close": "Fermer",
+    "confirm": "Confirmer"
+  },
+  "status": {
+    "openEnrollment": "Inscriptions ouvertes",
+    "comingSoon": "Bientôt disponible",
+    "full": "Complet",
+    "waitlist": "Liste d'attente",
+    "onDemand": "Formation à la demande"
+  },
+  "level": {
+    "beginner": "Débutant",
+    "intermediate": "Intermédiaire",
+    "advanced": "Avancé",
+    "allLevels": "Tous niveaux"
+  },
+  "format": {
+    "inPerson": "Présentiel",
+    "virtual": "Classe virtuelle",
+    "elearning": "E-learning",
+    "hybrid": "Hybride",
+    "corporate": "Formation en entreprise",
+    "coaching": "Coaching individuel",
+    "online": "En ligne"
+  },
+  "language": {
+    "fr": "Français",
+    "en": "Anglais",
+    "bilingual": "Bilingue FR/EN"
+  },
+  "forms": {
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "gender": "Sexe (facultatif)",
+    "email": "Adresse e-mail",
+    "phone": "Téléphone",
+    "country": "Pays",
+    "city": "Ville",
+    "organization": "Organisation",
+    "position": "Fonction",
+    "sector": "Secteur d'activité",
+    "message": "Message",
+    "subject": "Sujet",
+    "requestType": "Type de demande",
+    "consent": "J'accepte que mes données soient utilisées conformément à la politique de confidentialité.",
+    "newsletterConsent": "J'accepte de recevoir les actualités et formations d'Eden Datawize par e-mail.",
+    "required": "Ce champ est requis.",
+    "invalidEmail": "Adresse e-mail invalide.",
+    "optional": "facultatif",
+    "selectPlaceholder": "Sélectionner...",
+    "successTitle": "Merci, votre demande a bien été envoyée.",
+    "successBody": "Notre équipe vous répondra dans les meilleurs délais.",
+    "errorTitle": "Une erreur est survenue.",
+    "errorBody": "Merci de réessayer ou de nous contacter directement.",
+    "referenceLabel": "Référence"
+  },
+  "newsletter": {
+    "title": "Restez informé",
+    "description": "Recevez nos nouvelles formations, places disponibles et ressources data directement par e-mail.",
+    "placeholder": "Votre adresse e-mail",
+    "firstNamePlaceholder": "Prénom (facultatif)",
+    "cta": "S'abonner",
+    "unsubscribe": "Se désabonner à tout moment."
+  },
+  "priorityCountries": {
+    "td": "Tchad",
+    "rw": "Rwanda"
+  },
+  "countries": {
+    "td": "Tchad",
+    "rw": "Rwanda",
+    "cm": "Cameroun",
+    "sn": "Sénégal",
+    "ci": "Côte d'Ivoire",
+    "cd": "République démocratique du Congo",
+    "cg": "Congo-Brazzaville",
+    "ke": "Kenya",
+    "ng": "Nigeria",
+    "za": "Afrique du Sud",
+    "bj": "Bénin",
+    "tg": "Togo",
+    "ml": "Mali",
+    "ne": "Niger",
+    "ga": "Gabon",
+    "ug": "Ouganda",
+    "fr": "France",
+    "be": "Belgique",
+    "ca": "Canada",
+    "other": "Autre pays"
+  },
+  "currency": {
+    "XAF": "Franc CFA (XAF)",
+    "RWF": "Franc rwandais (RWF)",
+    "USD": "Dollar américain (USD)",
+    "EUR": "Euro (EUR)"
+  },
+  "footer": {
+    "about": "Eden Datawize forme les professionnels, étudiants et organisations d'Afrique aux compétences essentielles en analyse de données, statistiques, Business Intelligence, Data Science et intelligence artificielle.",
+    "navigationTitle": "Navigation",
+    "coursesTitle": "Formations",
+    "resourcesTitle": "Ressources",
+    "contactTitle": "Contact",
+    "legalTitle": "Informations légales",
+    "followUs": "Suivez-nous",
+    "priorityMarkets": "Marchés prioritaires",
+    "priorityMarketsNote": "Eden Datawize accompagne apprenants et organisations partout en Afrique, avec le Tchad et le Rwanda comme marchés prioritaires.",
+    "onlineNote": "Formations en ligne accessibles depuis toute l'Afrique et la diaspora.",
+    "rightsReserved": "Tous droits réservés.",
+    "legalLinks": {
+      "privacy": "Politique de confidentialité",
+      "terms": "Conditions générales",
+      "enrollment": "Conditions d'inscription",
+      "cancellation": "Politique d'annulation",
+      "refund": "Politique de remboursement",
+      "cookies": "Politique relative aux cookies",
+      "legalNotice": "Mentions légales"
+    }
+  },
+  "placeholder": {
+    "toComplete": "À compléter"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "body": "La page que vous recherchez n'existe pas ou a été déplacée.",
+    "cta": "Retour à l'accueil"
+  },
+  "misc": {
+    "startingFrom": "à partir de",
+    "spotsLeft": "places restantes",
+    "duration": "Durée",
+    "nextSession": "Prochaine session",
+    "trainer": "Formateur",
+    "certificate": "Certificat",
+    "category": "Catégorie"
+  }
+}

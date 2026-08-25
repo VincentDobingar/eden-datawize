@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "title": "Frequently Asked Questions | Eden Datawize",
+    "description": "Answers to common questions about Eden Datawize courses, enrollment, payment and certificates."
+  },
+  "hero": {
+    "title": "Frequently asked questions",
+    "description": "Find answers to the most common questions about our courses and services."
+  },
+  "categories": {
+    "general": "General",
+    "enrollment": "Enrollment",
+    "payment": "Payment",
+    "courses": "Courses",
+    "certificates": "Certificates",
+    "corporate": "Organisations"
+  },
+  "items": [
+    {
+      "category": "general",
+      "question": "In which countries does Eden Datawize offer courses?",
+      "answer": "Eden Datawize is based in Chad and is growing its presence in Rwanda. Through our online courses, we also support learners across the rest of Africa and the diaspora."
+    },
+    {
+      "category": "general",
+      "question": "Are courses available in both French and English?",
+      "answer": "Yes, our courses and the entire platform are available in both French and English."
+    },
+    {
+      "category": "enrollment",
+      "question": "How do I enroll in a course?",
+      "answer": "Choose a course, select a session, complete the enrollment form and confirm your payment. You will receive a confirmation by email."
+    },
+    {
+      "category": "payment",
+      "question": "What payment methods are available?",
+      "answer": "Available payment methods vary by country (Mobile Money, bank transfer, manual payment, card payment). [To be completed: active payment methods]"
+    },
+    {
+      "category": "certificates",
+      "question": "Do I receive a certificate at the end of the course?",
+      "answer": "Yes, an Eden Datawize certificate is issued upon completion of every course."
+    },
+    {
+      "category": "corporate",
+      "question": "Do you offer training for companies and NGOs?",
+      "answer": "Yes, we design tailored training for companies, NGOs, institutions and international organisations. See our Corporate Solutions page."
+    }
+  ]
+}

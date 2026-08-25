@@ -1,0 +1,118 @@
+{
+  "login": {
+    "meta": { "title": "Log in | Eden Datawize", "description": "Log in to your Eden Datawize learner space." },
+    "title": "Log in",
+    "email": "Email address",
+    "password": "Password",
+    "forgotPassword": "Forgot your password?",
+    "submit": "Log in",
+    "noAccount": "Don't have an account?",
+    "createAccount": "Create an account",
+    "error": "Incorrect email or password.",
+    "twoFactor": {
+      "title": "Verification code",
+      "description": "Enter the 6-digit code from your authenticator app, or one of your backup codes.",
+      "code": "Verification code",
+      "submit": "Verify",
+      "error": "Invalid or expired code.",
+      "backToLogin": "Back to login"
+    }
+  },
+  "forgotPassword": {
+    "meta": { "title": "Forgot password | Eden Datawize", "description": "Reset your Eden Datawize password." },
+    "title": "Forgot password",
+    "description": "Enter your email address: if an account exists, you'll receive a link to reset your password.",
+    "email": "Email address",
+    "submit": "Send link",
+    "successTitle": "Email sent",
+    "successBody": "If an account exists for this address, a reset link was just sent.",
+    "backToLogin": "Back to login",
+    "error": "Something went wrong. Please try again."
+  },
+  "resetPassword": {
+    "meta": { "title": "Reset password | Eden Datawize", "description": "Choose a new Eden Datawize password." },
+    "title": "Reset password",
+    "password": "New password",
+    "confirmPassword": "Confirm password",
+    "passwordHint": "At least 10 characters, with at least one letter and one digit.",
+    "submit": "Reset",
+    "successTitle": "Password updated",
+    "successBody": "Your password has been reset successfully.",
+    "goToLogin": "Log in",
+    "invalidLinkTitle": "Invalid link",
+    "invalidLinkBody": "This reset link is invalid or incomplete. Request a new one.",
+    "requestNewLink": "Request a new link",
+    "error": "This reset link is invalid or has expired.",
+    "passwordMismatch": "Passwords don't match.",
+    "passwordTooWeak": "Password must be at least 10 characters, with a letter and a digit."
+  },
+  "register": {
+    "meta": { "title": "Create an account | Eden Datawize", "description": "Create your Eden Datawize learner account." },
+    "title": "Create an account",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "Email address",
+    "password": "Password",
+    "passwordHint": "At least 10 characters, with at least one letter and one digit.",
+    "confirmPassword": "Confirm password",
+    "country": "Country",
+    "preferredLanguage": "Preferred language",
+    "submit": "Create my account",
+    "haveAccount": "Already have an account?",
+    "login": "Log in",
+    "passwordTooWeak": "Password must be at least 10 characters, with a letter and a digit.",
+    "passwordMismatch": "Passwords don't match.",
+    "emailTaken": "An account already exists with this email address.",
+    "error": "Account creation failed. Please try again."
+  },
+  "dashboard": {
+    "meta": { "title": "Learner Space | Eden Datawize", "description": "Access your courses, progress, certificates and invoices." },
+    "title": "Learner space",
+    "greeting": "Hello, {{name}}.",
+    "welcomeNotice": "This space is being built progressively — new features will appear here soon.",
+    "myEnrollments": {
+      "title": "My enrollments",
+      "empty": "You don't have any enrollment yet. Browse our courses to enroll.",
+      "browseCourses": "Browse courses",
+      "error": "Couldn't load your enrollments.",
+      "reference": "Reference"
+    },
+    "verifyBanner": {
+      "message": "Please verify your email address to secure your account.",
+      "resendCta": "Resend verification email",
+      "resendSuccess": "A new verification email has been sent.",
+      "resendError": "Couldn't send the email. Please try again.",
+      "dismiss": "Dismiss"
+    },
+    "comingSoonTitle": "Coming soon",
+    "sections": {
+      "progress": "Progress",
+      "materials": "Course materials",
+      "assignments": "Assignments",
+      "quizzes": "Quizzes",
+      "results": "Results",
+      "certificates": "Certificates",
+      "invoices": "Invoices",
+      "payments": "Payments",
+      "notifications": "Notifications",
+      "support": "Support"
+    }
+  },
+  "guard": {
+    "loading": "Loading…",
+    "forbiddenBody": "Log in to access your learner space.",
+    "loginCta": "Log in"
+  },
+  "verifyEmail": {
+    "meta": { "title": "Verify your email | Eden Datawize", "description": "Confirm your Eden Datawize account email address." },
+    "title": "Email verification",
+    "verifying": "Verifying your email address…",
+    "successTitle": "Email verified",
+    "successBody": "Your email address has been confirmed.",
+    "goToDashboard": "Go to my learner space",
+    "errorTitle": "Verification failed",
+    "errorBody": "This verification link is invalid or has expired.",
+    "invalidLinkTitle": "Invalid link",
+    "invalidLinkBody": "This verification link is invalid or incomplete."
+  }
+}

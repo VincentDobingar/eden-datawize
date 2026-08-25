@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Calendrier des sessions de formation | Eden Datawize",
+    "description": "Consultez les prochaines sessions de formation Eden Datawize : dates, villes, pays, formats et places disponibles."
+  },
+  "hero": {
+    "title": "Calendrier des sessions",
+    "description": "Retrouvez toutes les prochaines sessions de formation, en présentiel comme en ligne."
+  },
+  "filters": {
+    "month": "Mois",
+    "course": "Formation",
+    "country": "Pays",
+    "language": "Langue",
+    "format": "Modalité",
+    "status": "Statut"
+  },
+  "table": {
+    "course": "Formation",
+    "date": "Date",
+    "time": "Horaire",
+    "timezone": "Fuseau horaire",
+    "location": "Lieu",
+    "format": "Modalité",
+    "language": "Langue",
+    "seats": "Places",
+    "status": "Statut",
+    "trainer": "Formateur",
+    "price": "Tarif",
+    "action": "Action"
+  },
+  "onlineNote": "Pour les formations en ligne, les horaires sont indiqués selon le fuseau horaire Afrique/Ndjamena (Tchad) et Afrique/Kigali (Rwanda).",
+  "empty": "Aucune session ne correspond à ces critères pour le moment."
+}

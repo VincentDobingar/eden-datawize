@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "title": "Impact & Achievements | Eden Datawize",
+    "description": "Discover the case studies, cohorts trained and results achieved by Eden Datawize across Africa."
+  },
+  "hero": {
+    "title": "Impact & achievements",
+    "description": "The concrete results of our work in Chad, Rwanda and across Africa."
+  },
+  "caseStudies": { "title": "Case studies", "empty": "[To be completed: validated case studies]" },
+  "cohorts": { "title": "Cohorts trained", "empty": "[To be completed: cohort history]" },
+  "results": { "title": "Results", "empty": "[To be completed: result indicators]" },
+  "gallery": { "title": "Gallery", "empty": "[To be completed: validated photos from training sessions]" }
+}

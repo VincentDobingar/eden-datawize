@@ -1,0 +1,82 @@
+{
+  "disclaimer": "Ce contenu est un modèle fourni à titre indicatif et doit être validé par un conseil juridique avant publication définitive.",
+  "lastUpdated": "Dernière mise à jour",
+  "privacy": {
+    "meta": { "title": "Politique de confidentialité | Eden Datawize", "description": "Comment Eden Datawize collecte, utilise et protège vos données personnelles." },
+    "title": "Politique de confidentialité",
+    "intro": "Eden Datawize accorde une grande importance à la protection des données personnelles de ses apprenants, clients et partenaires.",
+    "sections": [
+      { "heading": "Données collectées", "body": "Nous collectons les informations que vous nous fournissez lors de votre inscription, de vos demandes de contact ou de devis (nom, e-mail, téléphone, pays, organisation) ainsi que des données techniques liées à l'utilisation du site." },
+      { "heading": "Finalités du traitement", "body": "Vos données sont utilisées pour gérer vos inscriptions, communiquer avec vous, améliorer nos services et, avec votre consentement, vous informer de nos actualités." },
+      { "heading": "Partage des données", "body": "Vos données ne sont jamais vendues. Elles peuvent être partagées avec nos prestataires techniques (hébergement, paiement) strictement dans le cadre de la fourniture du service." },
+      { "heading": "Conservation des données", "body": "Vos données sont conservées pour la durée nécessaire aux finalités décrites, conformément à la réglementation applicable." },
+      { "heading": "Vos droits", "body": "Vous disposez d'un droit d'accès, de rectification, de suppression et d'opposition sur vos données personnelles. [À compléter : coordonnées de contact pour l'exercice des droits]" },
+      { "heading": "Sécurité", "body": "Nous mettons en œuvre des mesures techniques et organisationnelles pour protéger vos données contre tout accès non autorisé." }
+    ]
+  },
+  "terms": {
+    "meta": { "title": "Conditions générales | Eden Datawize", "description": "Conditions générales d'utilisation des services Eden Datawize." },
+    "title": "Conditions générales",
+    "intro": "Les présentes conditions générales encadrent l'utilisation de la plateforme et des services proposés par Eden Datawize.",
+    "sections": [
+      { "heading": "Objet", "body": "Les présentes conditions régissent l'accès et l'utilisation du site et des services de formation d'Eden Datawize." },
+      { "heading": "Accès aux services", "body": "L'accès à certains services (espace apprenant, inscriptions) nécessite la création d'un compte et l'acceptation des présentes conditions." },
+      { "heading": "Propriété intellectuelle", "body": "Les contenus pédagogiques, textes, visuels et supports publiés par Eden Datawize sont protégés par le droit de la propriété intellectuelle." },
+      { "heading": "Responsabilité", "body": "Eden Datawize met tout en œuvre pour assurer la qualité de ses services sans garantir un résultat spécifique lié à l'utilisation des compétences acquises." },
+      { "heading": "Modification des conditions", "body": "Eden Datawize se réserve le droit de modifier les présentes conditions ; les utilisateurs en seront informés." },
+      { "heading": "Droit applicable", "body": "[À compléter : droit applicable et juridiction compétente]" }
+    ]
+  },
+  "enrollment": {
+    "meta": { "title": "Conditions d'inscription | Eden Datawize", "description": "Conditions applicables à l'inscription aux formations Eden Datawize." },
+    "title": "Conditions d'inscription",
+    "intro": "Ces conditions précisent les modalités d'inscription aux formations proposées par Eden Datawize.",
+    "sections": [
+      { "heading": "Processus d'inscription", "body": "L'inscription est confirmée après réception du formulaire complet et, le cas échéant, du paiement ou de sa confirmation." },
+      { "heading": "Places disponibles", "body": "Les inscriptions sont traitées dans la limite des places disponibles ; une liste d'attente peut être proposée pour les sessions complètes." },
+      { "heading": "Documents requis", "body": "Certaines formations peuvent nécessiter la fourniture de documents complémentaires. [À compléter]" },
+      { "heading": "Confirmation", "body": "Une confirmation d'inscription est envoyée par e-mail avec les informations pratiques de la session." }
+    ]
+  },
+  "cancellation": {
+    "meta": { "title": "Politique d'annulation | Eden Datawize", "description": "Conditions d'annulation d'une inscription ou d'une session de formation." },
+    "title": "Politique d'annulation",
+    "intro": "Cette politique décrit les conditions d'annulation d'une inscription par l'apprenant ou par Eden Datawize.",
+    "sections": [
+      { "heading": "Annulation par l'apprenant", "body": "[À compléter : délais et conditions d'annulation par l'apprenant]" },
+      { "heading": "Annulation ou report par Eden Datawize", "body": "Eden Datawize peut être amené à reporter ou annuler une session (nombre de participants insuffisant, cas de force majeure). Les apprenants concernés en seront informés au plus tôt." },
+      { "heading": "Modalités pratiques", "body": "[À compléter : procédure d'annulation]" }
+    ]
+  },
+  "refund": {
+    "meta": { "title": "Politique de remboursement | Eden Datawize", "description": "Conditions de remboursement applicables aux formations Eden Datawize." },
+    "title": "Politique de remboursement",
+    "intro": "Cette politique décrit les conditions dans lesquelles un remboursement peut être accordé.",
+    "sections": [
+      { "heading": "Conditions générales de remboursement", "body": "[À compléter : conditions et délais de remboursement]" },
+      { "heading": "Cas de session annulée par Eden Datawize", "body": "En cas d'annulation d'une session par Eden Datawize, un remboursement intégral ou un report vers une prochaine session est proposé." },
+      { "heading": "Délai de traitement", "body": "[À compléter : délai de traitement des remboursements]" }
+    ]
+  },
+  "cookies": {
+    "meta": { "title": "Politique relative aux cookies | Eden Datawize", "description": "Utilisation des cookies sur le site Eden Datawize." },
+    "title": "Politique relative aux cookies",
+    "intro": "Cette politique explique comment Eden Datawize utilise les cookies et technologies similaires sur son site.",
+    "sections": [
+      { "heading": "Qu'est-ce qu'un cookie ?", "body": "Un cookie est un petit fichier stocké sur votre appareil lors de la visite d'un site internet." },
+      { "heading": "Cookies utilisés", "body": "Nous utilisons des cookies nécessaires au fonctionnement du site (langue, session) ainsi que, le cas échéant, des cookies de mesure d'audience." },
+      { "heading": "Gestion des cookies", "body": "Vous pouvez configurer votre navigateur pour refuser les cookies ou être averti avant leur dépôt." }
+    ]
+  },
+  "notice": {
+    "meta": { "title": "Mentions légales | Eden Datawize", "description": "Mentions légales du site Eden Datawize." },
+    "title": "Mentions légales",
+    "intro": "Informations légales relatives à l'éditeur et à l'hébergeur du site.",
+    "sections": [
+      { "heading": "Éditeur du site", "body": "Eden Datawize. [À compléter : forme juridique, siège social, numéro d'enregistrement]" },
+      { "heading": "Directeur de la publication", "body": "[À compléter]" },
+      { "heading": "Hébergement", "body": "[À compléter : nom et coordonnées de l'hébergeur]" },
+      { "heading": "Contact", "body": "[À compléter : e-mail de contact légal]" }
+    ]
+  }
+}

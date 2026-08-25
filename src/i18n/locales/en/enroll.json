@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "title": "Course Enrollment | Eden Datawize",
+    "description": "Enroll in an Eden Datawize course in a few simple, secure steps."
+  },
+  "hero": {
+    "title": "Enrollment",
+    "description": "Complete your enrollment in five simple steps."
+  },
+  "steps": {
+    "course": "Course",
+    "profile": "Profile",
+    "context": "Context",
+    "payment": "Payment",
+    "summary": "Summary"
+  },
+  "step1": {
+    "title": "Choose your course",
+    "course": "Course",
+    "session": "Session",
+    "format": "Format",
+    "language": "Language"
+  },
+  "step2": {
+    "title": "Your information",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "gender": "Gender (optional)",
+    "email": "Email address",
+    "country": "Country",
+    "dialCode": "Dial code",
+    "phone": "Phone number",
+    "city": "City"
+  },
+  "step3": {
+    "title": "Your context",
+    "profession": "Profession",
+    "organization": "Organization",
+    "sector": "Industry / sector",
+    "experienceLevel": "Experience level",
+    "goals": "Training goals"
+  },
+  "step4": {
+    "title": "Payment",
+    "participationMode": "Participation mode",
+    "participationModeOptions": { "individual": "As an individual", "sponsored": "Sponsored by an organization" },
+    "billingInfo": "Billing information",
+    "paymentMethod": "Payment method",
+    "paymentPending": "This payment method will be available soon. A manual payment can be arranged with our team.",
+    "billingName": "Billing name / company name",
+    "billingAddress": "Billing address"
+  },
+  "step5": {
+    "title": "Summary",
+    "reviewInfo": "Review your information before confirming your enrollment.",
+    "acceptTerms": "I accept the terms and conditions and the privacy policy.",
+    "acceptEnrollmentTerms": "I have read the enrollment and cancellation terms.",
+    "confirm": "Confirm enrollment"
+  },
+  "success": {
+    "title": "Your enrollment has been received",
+    "body": "A confirmation email has been sent to you with your enrollment reference and next steps.",
+    "reference": "Enrollment reference",
+    "backHome": "Back to homepage"
+  },
+  "waitlist": {
+    "title": "Session full",
+    "body": "This session is currently full. You can join the waitlist."
+  }
+}

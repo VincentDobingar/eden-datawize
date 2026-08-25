@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "title": "Data, Power BI, Python, SQL & Data Science Courses | Eden Datawize",
+    "description": "Explore the Eden Datawize course catalogue: data analytics, statistics, advanced Excel, Power BI, SQL, Python, Data Science and artificial intelligence, in Chad, Rwanda and online."
+  },
+  "hero": {
+    "title": "Our courses",
+    "description": "A complete catalogue to build your data skills, whatever your level or sector."
+  },
+  "categories": {
+    "analytics": "Data Analytics",
+    "statistics": "Statistics",
+    "bi": "Business Intelligence",
+    "programming": "Programming & Databases",
+    "visualization": "Data Visualization",
+    "dataScience": "Data Science",
+    "ai": "Artificial Intelligence",
+    "meal": "MEAL & Monitoring-Evaluation"
+  },
+  "filters": {
+    "search": "Search a course",
+    "searchPlaceholder": "E.g. Power BI, Python, statistics...",
+    "domain": "Domain",
+    "level": "Level",
+    "format": "Format",
+    "language": "Language",
+    "duration": "Duration",
+    "country": "Country",
+    "nextSessionOnly": "Upcoming sessions only",
+    "onlineOnly": "Available online",
+    "sortBy": "Sort by",
+    "sortDate": "Date",
+    "sortPrice": "Price",
+    "sortPopularity": "Popularity",
+    "noResults": "No course matches your search.",
+    "resultsCount": "{{count}} course found",
+    "resultsCount_other": "{{count}} courses found"
+  },
+  "card": {
+    "from": "from",
+    "priceOnRequest": "Price on request",
+    "seats": "seats available",
+    "viewProgram": "View course"
+  },
+  "detail": {
+    "objectives": "Objectives",
+    "audience": "Target audience",
+    "prerequisites": "Prerequisites",
+    "skills": "Skills you will gain",
+    "program": "Detailed programme",
+    "modules": "Modules",
+    "tools": "Tools used",
+    "projects": "Hands-on projects",
+    "schedule": "Session schedule",
+    "trainer": "Trainer",
+    "price": "Price",
+    "certificate": "Certificate",
+    "seatsAvailable": "Seats available",
+    "faq": "Frequently asked questions",
+    "testimonials": "Testimonials",
+    "similarCourses": "Similar courses",
+    "shareTitle": "Share this course",
+    "downloadBrochure": "Download brochure",
+    "requestInfo": "Request more information",
+    "requestCorporate": "Request corporate training",
+    "certificateYes": "Eden Datawize certificate issued upon completion",
+    "backToCourses": "Back to catalogue"
+  },
+  "notFound": {
+    "title": "Course not found",
+    "body": "This course does not exist or is no longer available."
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "title": "Eden Datawize — Formations en analyse de données, Power BI, Data Science en Afrique",
+    "description": "Eden Datawize forme professionnels, étudiants et organisations en Afrique aux compétences data : analyse de données, statistiques, Excel, Power BI, SQL, Python, Data Science et IA. Présentiel, en ligne et sur mesure."
+  },
+  "announcement": {
+    "text": "",
+    "cta": "En savoir plus"
+  },
+  "hero": {
+    "eyebrow": "Formation & expertise data en Afrique",
+    "title": "Développez les compétences data qui transforment les décisions en Afrique.",
+    "description": "Eden Datawize forme les professionnels, étudiants et organisations aux compétences essentielles en analyse de données, statistiques, Business Intelligence, Data Science et intelligence artificielle.",
+    "ctaPrimary": "Découvrir nos formations",
+    "ctaSecondary": "Former votre équipe",
+    "badge": "Tchad · Rwanda · Afrique"
+  },
+  "stats": {
+    "title": "Eden Datawize en quelques chiffres",
+    "learners": "Apprenants formés",
+    "courses": "Formations proposées",
+    "organizations": "Organisations accompagnées",
+    "countries": "Pays représentés",
+    "satisfaction": "Taux de satisfaction",
+    "certifications": "Certifications délivrées"
+  },
+  "expertise": {
+    "title": "Nos domaines d'expertise",
+    "description": "Un socle de compétences complet, du premier niveau d'analyse jusqu'à l'intelligence artificielle appliquée.",
+    "items": {
+      "training": { "title": "Formation en data", "description": "Parcours structurés pour monter en compétence, du débutant au niveau avancé." },
+      "statistics": { "title": "Statistique appliquée", "description": "Fondamentaux statistiques pour une analyse rigoureuse et fiable." },
+      "analytics": { "title": "Analyse de données", "description": "Excel avancé, SQL et méthodes d'analyse pour des décisions éclairées." },
+      "visualization": { "title": "Visualisation des données", "description": "Construire des tableaux de bord clairs, utiles et percutants." },
+      "bi": { "title": "Business Intelligence", "description": "Power BI et architectures de reporting pour piloter la performance." },
+      "dataScience": { "title": "Data Science", "description": "Python, R et modélisation pour extraire de la valeur des données." },
+      "ai": { "title": "Intelligence artificielle", "description": "Comprendre et appliquer le Machine Learning à des cas concrets." },
+      "meal": { "title": "MEAL & suivi-évaluation", "description": "Qualité des données et reporting pour ONG, projets et institutions." }
+    }
+  },
+  "featuredCourses": {
+    "title": "Formations populaires",
+    "description": "Une sélection de nos formations les plus suivies, en présentiel, en ligne ou en format hybride.",
+    "cta": "Voir toutes les formations"
+  },
+  "whyUs": {
+    "title": "Pourquoi choisir Eden Datawize",
+    "description": "Une pédagogie pratique, pensée pour le contexte africain et orientée résultats.",
+    "items": {
+      "practical": { "title": "Approche pratique", "description": "Des projets concrets et des cas d'usage réels dès les premières séances." },
+      "trainers": { "title": "Formateurs expérimentés", "description": "Des experts africains combinant pratique professionnelle et pédagogie." },
+      "context": { "title": "Adapté au contexte africain", "description": "Des programmes conçus pour les réalités du Tchad, du Rwanda et du continent." },
+      "support": { "title": "Accompagnement personnalisé", "description": "Un suivi individualisé avant, pendant et après la formation." },
+      "flexibility": { "title": "Flexibilité", "description": "Des formats et horaires adaptés aux contraintes professionnelles." },
+      "bilingual": { "title": "Formations bilingues", "description": "Un enseignement disponible en français et en anglais." },
+      "certification": { "title": "Certifications", "description": "Une attestation reconnue à l'issue de chaque parcours." },
+      "modes": { "title": "Présentiel et en ligne", "description": "Apprenez où que vous soyez, selon le format qui vous convient." }
+    }
+  },
+  "deliveryModes": {
+    "title": "Nos modes de formation",
+    "description": "Choisissez le format le plus adapté à votre organisation ou à votre rythme.",
+    "items": {
+      "inPerson": { "title": "Présentiel", "description": "Sessions en salle, dans nos centres partenaires." },
+      "virtual": { "title": "Classe virtuelle", "description": "Cours en direct, à distance, avec interaction en temps réel." },
+      "elearning": { "title": "E-learning", "description": "Modules en ligne à suivre à votre propre rythme." },
+      "hybrid": { "title": "Formation hybride", "description": "Le meilleur du présentiel et du distanciel combinés." },
+      "corporate": { "title": "Formation en entreprise", "description": "Un programme sur mesure déployé au sein de votre organisation." },
+      "coaching": { "title": "Coaching individuel", "description": "Un accompagnement personnalisé pour un objectif précis." }
+    }
+  },
+  "process": {
+    "title": "Comment s'inscrire",
+    "description": "Un parcours d'inscription simple, en cinq étapes.",
+    "steps": {
+      "choose": { "title": "Choisir une formation", "description": "Parcourez notre catalogue et trouvez le programme adapté à vos objectifs." },
+      "session": { "title": "Sélectionner une session", "description": "Consultez le calendrier et choisissez la date qui vous convient." },
+      "register": { "title": "Compléter l'inscription", "description": "Renseignez vos informations en quelques minutes." },
+      "pay": { "title": "Effectuer le paiement", "description": "Réglez ou confirmez votre paiement selon les moyens disponibles." },
+      "confirm": { "title": "Recevoir la confirmation", "description": "Recevez votre confirmation et les détails pratiques par e-mail." }
+    }
+  },
+  "corporateTeaser": {
+    "title": "Solutions pour organisations",
+    "description": "Entreprises, ONG, institutions publiques, établissements d'enseignement et organisations internationales : nous concevons des parcours sur mesure pour faire monter vos équipes en compétence.",
+    "cta": "Découvrir nos solutions pour organisations"
+  },
+  "testimonials": {
+    "title": "Ce qu'en disent nos apprenants",
+    "description": "[À compléter : témoignages authentiques validés par Eden Datawize]",
+    "empty": "Les témoignages de nos apprenants seront publiés ici prochainement."
+  },
+  "partners": {
+    "title": "Ils nous font confiance",
+    "empty": "[À compléter : liste des partenaires validés]"
+  },
+  "africaReach": {
+    "title": "Une portée panafricaine",
+    "description": "Formations accessibles au Tchad, au Rwanda et partout ailleurs en Afrique grâce à nos sessions en ligne et hybrides.",
+    "priorityLabel": "Marchés prioritaires",
+    "onlineTitle": "Formations en ligne",
+    "onlineDescription": "Rejoignez nos classes virtuelles et modules e-learning depuis n'importe quel pays africain ou depuis la diaspora."
+  },
+  "resourcesTeaser": {
+    "title": "Ressources data",
+    "description": "Articles, guides et webinaires pour progresser en continu.",
+    "cta": "Explorer les ressources"
+  },
+  "finalCta": {
+    "title": "Prêt à transformer vos données en décisions utiles ?",
+    "ctaPrimary": "Découvrir nos formations",
+    "ctaSecondary": "Former votre équipe"
+  }
+}

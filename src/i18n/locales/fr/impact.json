@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "title": "Réalisations et impact | Eden Datawize",
+    "description": "Découvrez les études de cas, promotions formées et résultats obtenus par Eden Datawize en Afrique."
+  },
+  "hero": {
+    "title": "Réalisations et impact",
+    "description": "Les résultats concrets de notre action au Tchad, au Rwanda et en Afrique."
+  },
+  "caseStudies": { "title": "Études de cas", "empty": "[À compléter : études de cas validées]" },
+  "cohorts": { "title": "Promotions formées", "empty": "[À compléter : historique des promotions]" },
+  "results": { "title": "Résultats", "empty": "[À compléter : indicateurs de résultats]" },
+  "gallery": { "title": "Galerie", "empty": "[À compléter : photos validées des sessions de formation]" }
+}

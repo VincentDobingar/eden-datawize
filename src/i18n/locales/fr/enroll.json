@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "title": "Inscription à une formation | Eden Datawize",
+    "description": "Inscrivez-vous à une formation Eden Datawize en quelques étapes simples et sécurisées."
+  },
+  "hero": {
+    "title": "Inscription",
+    "description": "Complétez votre inscription en cinq étapes simples."
+  },
+  "steps": {
+    "course": "Formation",
+    "profile": "Profil",
+    "context": "Contexte",
+    "payment": "Paiement",
+    "summary": "Récapitulatif"
+  },
+  "step1": {
+    "title": "Choisissez votre formation",
+    "course": "Formation",
+    "session": "Session",
+    "format": "Format",
+    "language": "Langue"
+  },
+  "step2": {
+    "title": "Vos informations",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "gender": "Sexe (facultatif)",
+    "email": "Adresse e-mail",
+    "country": "Pays",
+    "dialCode": "Indicatif",
+    "phone": "Téléphone",
+    "city": "Ville"
+  },
+  "step3": {
+    "title": "Votre contexte",
+    "profession": "Profession",
+    "organization": "Organisation",
+    "sector": "Secteur d'activité",
+    "experienceLevel": "Niveau d'expérience",
+    "goals": "Objectifs de la formation"
+  },
+  "step4": {
+    "title": "Paiement",
+    "participationMode": "Mode de participation",
+    "participationModeOptions": { "individual": "À titre individuel", "sponsored": "Pris en charge par une organisation" },
+    "billingInfo": "Informations de facturation",
+    "paymentMethod": "Moyen de paiement",
+    "paymentPending": "Ce moyen de paiement sera bientôt disponible. Un paiement manuel peut être organisé avec notre équipe.",
+    "billingName": "Nom / raison sociale de facturation",
+    "billingAddress": "Adresse de facturation"
+  },
+  "step5": {
+    "title": "Récapitulatif",
+    "reviewInfo": "Vérifiez vos informations avant de confirmer votre inscription.",
+    "acceptTerms": "J'accepte les conditions générales et la politique de confidentialité.",
+    "acceptEnrollmentTerms": "J'ai pris connaissance des conditions d'inscription et d'annulation.",
+    "confirm": "Confirmer l'inscription"
+  },
+  "success": {
+    "title": "Votre inscription a bien été enregistrée",
+    "body": "Un e-mail de confirmation vous a été envoyé avec votre référence d'inscription et les prochaines étapes.",
+    "reference": "Référence d'inscription",
+    "backHome": "Retour à l'accueil"
+  },
+  "waitlist": {
+    "title": "Session complète",
+    "body": "Cette session est actuellement complète. Vous pouvez rejoindre la liste d'attente."
+  }
+}

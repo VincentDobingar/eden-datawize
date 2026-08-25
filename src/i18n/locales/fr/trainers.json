@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "title": "Nos formateurs | Eden Datawize",
+    "description": "Découvrez les formateurs experts d'Eden Datawize : praticiens de la data, de la statistique et de la Business Intelligence en Afrique."
+  },
+  "hero": {
+    "title": "Nos formateurs",
+    "description": "Des experts africains qui allient pratique professionnelle et pédagogie, pour un apprentissage ancré dans la réalité du terrain."
+  },
+  "card": {
+    "specialties": "Spécialités",
+    "experience": "Expérience",
+    "languages": "Langues",
+    "courses": "Formations animées",
+    "certifications": "Certifications"
+  },
+  "empty": "[À compléter : profils des formateurs validés par Eden Datawize]"
+}

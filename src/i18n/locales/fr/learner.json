@@ -1,0 +1,118 @@
+{
+  "login": {
+    "meta": { "title": "Connexion | Eden Datawize", "description": "Connectez-vous à votre espace apprenant Eden Datawize." },
+    "title": "Connexion",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "forgotPassword": "Mot de passe oublié ?",
+    "submit": "Se connecter",
+    "noAccount": "Vous n'avez pas de compte ?",
+    "createAccount": "Créer un compte",
+    "error": "Adresse e-mail ou mot de passe incorrect.",
+    "twoFactor": {
+      "title": "Code de vérification",
+      "description": "Saisissez le code à 6 chiffres de votre application d'authentification, ou l'un de vos codes de secours.",
+      "code": "Code de vérification",
+      "submit": "Vérifier",
+      "error": "Code invalide ou expiré.",
+      "backToLogin": "Retour à la connexion"
+    }
+  },
+  "forgotPassword": {
+    "meta": { "title": "Mot de passe oublié | Eden Datawize", "description": "Réinitialisez votre mot de passe Eden Datawize." },
+    "title": "Mot de passe oublié",
+    "description": "Indiquez votre adresse e-mail : si un compte existe, vous recevrez un lien pour réinitialiser votre mot de passe.",
+    "email": "Adresse e-mail",
+    "submit": "Envoyer le lien",
+    "successTitle": "E-mail envoyé",
+    "successBody": "Si un compte existe pour cette adresse, un lien de réinitialisation vient d'être envoyé.",
+    "backToLogin": "Retour à la connexion",
+    "error": "Une erreur est survenue. Merci de réessayer."
+  },
+  "resetPassword": {
+    "meta": { "title": "Réinitialiser le mot de passe | Eden Datawize", "description": "Choisissez un nouveau mot de passe Eden Datawize." },
+    "title": "Réinitialiser le mot de passe",
+    "password": "Nouveau mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "passwordHint": "10 caractères minimum, avec au moins une lettre et un chiffre.",
+    "submit": "Réinitialiser",
+    "successTitle": "Mot de passe mis à jour",
+    "successBody": "Votre mot de passe a été réinitialisé avec succès.",
+    "goToLogin": "Se connecter",
+    "invalidLinkTitle": "Lien invalide",
+    "invalidLinkBody": "Ce lien de réinitialisation est invalide ou incomplet. Demandez-en un nouveau.",
+    "requestNewLink": "Demander un nouveau lien",
+    "error": "Ce lien de réinitialisation est invalide ou a expiré.",
+    "passwordMismatch": "Les mots de passe ne correspondent pas.",
+    "passwordTooWeak": "Le mot de passe doit contenir au moins 10 caractères, une lettre et un chiffre."
+  },
+  "register": {
+    "meta": { "title": "Créer un compte | Eden Datawize", "description": "Créez votre compte apprenant Eden Datawize." },
+    "title": "Créer un compte",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "passwordHint": "10 caractères minimum, avec au moins une lettre et un chiffre.",
+    "confirmPassword": "Confirmer le mot de passe",
+    "country": "Pays",
+    "preferredLanguage": "Langue préférée",
+    "submit": "Créer mon compte",
+    "haveAccount": "Vous avez déjà un compte ?",
+    "login": "Se connecter",
+    "passwordTooWeak": "Le mot de passe doit contenir au moins 10 caractères, une lettre et un chiffre.",
+    "passwordMismatch": "Les mots de passe ne correspondent pas.",
+    "emailTaken": "Un compte existe déjà avec cette adresse e-mail.",
+    "error": "La création du compte a échoué. Merci de réessayer."
+  },
+  "dashboard": {
+    "meta": { "title": "Espace apprenant | Eden Datawize", "description": "Retrouvez vos formations, votre progression, vos certificats et vos factures." },
+    "title": "Espace apprenant",
+    "greeting": "Bonjour, {{name}}.",
+    "welcomeNotice": "Cet espace est construit progressivement : de nouvelles fonctionnalités y apparaîtront bientôt.",
+    "myEnrollments": {
+      "title": "Mes inscriptions",
+      "empty": "Vous n'avez pas encore d'inscription. Parcourez nos formations pour vous inscrire.",
+      "browseCourses": "Voir les formations",
+      "error": "Impossible de charger vos inscriptions.",
+      "reference": "Référence"
+    },
+    "verifyBanner": {
+      "message": "Merci de vérifier votre adresse e-mail pour sécuriser votre compte.",
+      "resendCta": "Renvoyer l'e-mail de vérification",
+      "resendSuccess": "Un nouvel e-mail de vérification a été envoyé.",
+      "resendError": "Impossible d'envoyer l'e-mail. Merci de réessayer.",
+      "dismiss": "Ignorer"
+    },
+    "comingSoonTitle": "Bientôt disponible",
+    "sections": {
+      "progress": "Progression",
+      "materials": "Supports de cours",
+      "assignments": "Devoirs",
+      "quizzes": "Quiz",
+      "results": "Résultats",
+      "certificates": "Certificats",
+      "invoices": "Factures",
+      "payments": "Paiements",
+      "notifications": "Notifications",
+      "support": "Assistance"
+    }
+  },
+  "guard": {
+    "loading": "Chargement…",
+    "forbiddenBody": "Connectez-vous pour accéder à votre espace apprenant.",
+    "loginCta": "Se connecter"
+  },
+  "verifyEmail": {
+    "meta": { "title": "Vérifier votre e-mail | Eden Datawize", "description": "Confirmez l'adresse e-mail de votre compte Eden Datawize." },
+    "title": "Vérification de l'e-mail",
+    "verifying": "Vérification de votre adresse e-mail…",
+    "successTitle": "E-mail vérifié",
+    "successBody": "Votre adresse e-mail a été confirmée.",
+    "goToDashboard": "Aller à mon espace apprenant",
+    "errorTitle": "Vérification échouée",
+    "errorBody": "Ce lien de vérification est invalide ou a expiré.",
+    "invalidLinkTitle": "Lien invalide",
+    "invalidLinkBody": "Ce lien de vérification est invalide ou incomplet."
+  }
+}

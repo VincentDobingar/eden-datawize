@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "title": "Contact | Eden Datawize",
+    "description": "Contactez Eden Datawize pour toute question sur nos formations, nos solutions pour organisations ou un partenariat."
+  },
+  "hero": {
+    "title": "Contactez-nous",
+    "description": "Une question sur une formation, un devis, un partenariat ? Notre équipe vous répond rapidement."
+  },
+  "info": {
+    "title": "Nos coordonnées",
+    "phone": "Téléphone",
+    "whatsapp": "WhatsApp",
+    "email": "E-mail",
+    "address": "Adresse du siège",
+    "remote": "Services disponibles à distance pour toute l'Afrique",
+    "hours": "Horaires",
+    "hoursValue": "8h00 – 17h00",
+    "phoneValues": ["+250 798 697 010", "+235 63 04 34 34"],
+    "whatsappValues": ["+250 798 697 010", "+235 63 04 34 34"],
+    "emailValue": "info@eden-datawize.com",
+    "addressValue": "Kigali, Rwanda"
+  },
+  "form": {
+    "title": "Envoyez-nous un message",
+    "requestTypeOptions": {
+      "general": "Question générale",
+      "course": "Une formation",
+      "corporate": "Solution pour organisation",
+      "partnership": "Partenariat",
+      "support": "Support / espace apprenant",
+      "other": "Autre"
+    }
+  },
+  "quickFaq": {
+    "title": "Questions fréquentes",
+    "cta": "Voir toute la FAQ"
+  }
+}

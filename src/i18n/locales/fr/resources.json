@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "title": "Ressources data : articles, guides et webinaires | Eden Datawize",
+    "description": "Articles, guides pratiques, modèles téléchargeables et webinaires sur l'analyse de données, Power BI, Python et la Business Intelligence."
+  },
+  "hero": {
+    "title": "Ressources",
+    "description": "Des contenus gratuits pour progresser en continu sur l'analyse de données et la Business Intelligence."
+  },
+  "filters": {
+    "all": "Toutes les catégories",
+    "category": "Catégorie",
+    "search": "Rechercher une ressource"
+  },
+  "categories": {
+    "article": "Article",
+    "tutorial": "Tutoriel",
+    "guide": "Guide",
+    "template": "Modèle téléchargeable",
+    "study": "Étude",
+    "webinar": "Webinaire"
+  },
+  "card": {
+    "readTime": "min de lecture",
+    "download": "Télécharger"
+  },
+  "blog": {
+    "title": "Blog",
+    "description": "Actualités, analyses et conseils de l'équipe Eden Datawize.",
+    "meta": {
+      "title": "Blog Eden Datawize | Data, statistique et Business Intelligence",
+      "description": "Le blog d'Eden Datawize : actualités et conseils pratiques sur l'analyse de données, la statistique, Power BI et l'intelligence artificielle."
+    },
+    "backToBlog": "Retour au blog",
+    "publishedOn": "Publié le",
+    "by": "par",
+    "share": "Partager cet article"
+  },
+  "events": {
+    "title": "Événements et webinaires",
+    "description": "Nos prochains webinaires et événements, en ligne comme en présentiel.",
+    "meta": {
+      "title": "Événements et webinaires | Eden Datawize",
+      "description": "Consultez les prochains webinaires et événements organisés par Eden Datawize."
+    },
+    "empty": "[À compléter : prochains événements et webinaires]",
+    "register": "S'inscrire à l'événement"
+  }
+}

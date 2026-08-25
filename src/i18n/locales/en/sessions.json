@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Training Session Calendar | Eden Datawize",
+    "description": "Browse upcoming Eden Datawize training sessions: dates, cities, countries, formats and seats available."
+  },
+  "hero": {
+    "title": "Session calendar",
+    "description": "Find all upcoming training sessions, in person and online."
+  },
+  "filters": {
+    "month": "Month",
+    "course": "Course",
+    "country": "Country",
+    "language": "Language",
+    "format": "Format",
+    "status": "Status"
+  },
+  "table": {
+    "course": "Course",
+    "date": "Date",
+    "time": "Time",
+    "timezone": "Timezone",
+    "location": "Location",
+    "format": "Format",
+    "language": "Language",
+    "seats": "Seats",
+    "status": "Status",
+    "trainer": "Trainer",
+    "price": "Price",
+    "action": "Action"
+  },
+  "onlineNote": "For online courses, times are shown in Africa/Ndjamena (Chad) and Africa/Kigali (Rwanda) time.",
+  "empty": "No sessions match these criteria at the moment."
+}

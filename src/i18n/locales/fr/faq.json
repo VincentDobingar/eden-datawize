@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "title": "Foire aux questions | Eden Datawize",
+    "description": "Réponses aux questions fréquentes sur les formations, inscriptions, paiements et certifications Eden Datawize."
+  },
+  "hero": {
+    "title": "Foire aux questions",
+    "description": "Retrouvez les réponses aux questions les plus fréquentes sur nos formations et nos services."
+  },
+  "categories": {
+    "general": "Général",
+    "enrollment": "Inscription",
+    "payment": "Paiement",
+    "courses": "Formations",
+    "certificates": "Certificats",
+    "corporate": "Organisations"
+  },
+  "items": [
+    {
+      "category": "general",
+      "question": "Dans quels pays Eden Datawize propose-t-il des formations ?",
+      "answer": "Eden Datawize est basé au Tchad et développe sa présence au Rwanda. Grâce à nos formations en ligne, nous accompagnons aussi des apprenants partout ailleurs en Afrique et dans la diaspora."
+    },
+    {
+      "category": "general",
+      "question": "Les formations sont-elles disponibles en français et en anglais ?",
+      "answer": "Oui, nos formations et l'ensemble de la plateforme sont disponibles en français et en anglais."
+    },
+    {
+      "category": "enrollment",
+      "question": "Comment m'inscrire à une formation ?",
+      "answer": "Choisissez une formation, sélectionnez une session, complétez le formulaire d'inscription puis confirmez votre paiement. Vous recevrez une confirmation par e-mail."
+    },
+    {
+      "category": "payment",
+      "question": "Quels moyens de paiement sont disponibles ?",
+      "answer": "Les moyens de paiement disponibles varient selon votre pays (Mobile Money, virement bancaire, paiement manuel, carte bancaire). [À compléter : moyens de paiement activés]"
+    },
+    {
+      "category": "certificates",
+      "question": "Est-ce que je reçois un certificat à la fin de la formation ?",
+      "answer": "Oui, un certificat Eden Datawize est délivré à l'issue de chaque formation complétée."
+    },
+    {
+      "category": "corporate",
+      "question": "Proposez-vous des formations pour les entreprises et ONG ?",
+      "answer": "Oui, nous concevons des formations sur mesure pour les entreprises, ONG, institutions et organisations internationales. Consultez notre page Solutions pour organisations."
+    }
+  ]
+}

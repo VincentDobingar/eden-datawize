@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "À propos d'Eden Datawize | Formation data panafricaine",
+    "description": "Découvrez la mission, la vision et les valeurs d'Eden Datawize, structure panafricaine de formation en data basée au Tchad, présente au Rwanda."
+  },
+  "hero": {
+    "title": "À propos d'Eden Datawize",
+    "description": "Une structure panafricaine dédiée à la formation, à l'accompagnement et au développement des compétences en data."
+  },
+  "story": {
+    "title": "Notre histoire",
+    "body": "[À compléter : histoire détaillée d'Eden Datawize]"
+  },
+  "mission": {
+    "title": "Notre mission",
+    "body": "Former les professionnels, étudiants et organisations d'Afrique aux compétences data essentielles, pour transformer l'information en décisions utiles."
+  },
+  "vision": {
+    "title": "Notre vision",
+    "body": "Faire d'Eden Datawize une référence panafricaine de la formation et de l'expertise en data, au service du développement du continent."
+  },
+  "values": {
+    "title": "Nos valeurs",
+    "items": {
+      "excellence": { "title": "Excellence", "description": "Un haut niveau d'exigence pédagogique et professionnelle." },
+      "impact": { "title": "Impact", "description": "Des compétences directement applicables sur le terrain." },
+      "accessibility": { "title": "Accessibilité", "description": "Des formations pensées pour le plus grand nombre." },
+      "integrity": { "title": "Intégrité", "description": "Transparence et rigueur dans notre accompagnement." }
+    }
+  },
+  "approach": {
+    "title": "Notre approche pédagogique",
+    "body": "Une pédagogie pratique, fondée sur des cas concrets, des projets réels et un accompagnement personnalisé, en présentiel comme en ligne."
+  },
+  "panafrican": {
+    "title": "Une ambition panafricaine",
+    "body": "Eden Datawize a pour ancrage le Tchad et développe sa présence au Rwanda, avec l'ambition de servir des apprenants et organisations partout en Afrique.",
+    "chad": { "title": "Tchad", "description": "Marché principal et point d'ancrage d'Eden Datawize." },
+    "rwanda": { "title": "Rwanda", "description": "Deuxième marché prioritaire, en développement actif." },
+    "africa": { "title": "Afrique", "description": "Une vocation panafricaine portée par nos formations en ligne." }
+  },
+  "commitments": {
+    "title": "Nos engagements",
+    "employability": { "title": "Employabilité", "description": "Des compétences recherchées par les employeurs et organisations." },
+    "inclusion": { "title": "Inclusion", "description": "Un accès à la formation data pour tous les profils et tous les parcours." }
+  },
+  "team": {
+    "title": "Notre équipe",
+    "empty": "[À compléter : présentation de l'équipe Eden Datawize]"
+  },
+  "partners": {
+    "title": "Nos partenaires",
+    "empty": "[À compléter : liste des partenaires validés]"
+  }
+}

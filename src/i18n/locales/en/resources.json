@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "title": "Data Resources: Articles, Guides & Webinars | Eden Datawize",
+    "description": "Articles, practical guides, downloadable templates and webinars on data analytics, Power BI, Python and Business Intelligence."
+  },
+  "hero": {
+    "title": "Resources",
+    "description": "Free content to keep growing your data and Business Intelligence skills."
+  },
+  "filters": {
+    "all": "All categories",
+    "category": "Category",
+    "search": "Search a resource"
+  },
+  "categories": {
+    "article": "Article",
+    "tutorial": "Tutorial",
+    "guide": "Guide",
+    "template": "Downloadable template",
+    "study": "Study",
+    "webinar": "Webinar"
+  },
+  "card": {
+    "readTime": "min read",
+    "download": "Download"
+  },
+  "blog": {
+    "title": "Blog",
+    "description": "News, insights and advice from the Eden Datawize team.",
+    "meta": {
+      "title": "Eden Datawize Blog | Data, Statistics & Business Intelligence",
+      "description": "The Eden Datawize blog: news and practical advice on data analytics, statistics, Power BI and artificial intelligence."
+    },
+    "backToBlog": "Back to blog",
+    "publishedOn": "Published on",
+    "by": "by",
+    "share": "Share this article"
+  },
+  "events": {
+    "title": "Events & Webinars",
+    "description": "Our upcoming webinars and events, online and in person.",
+    "meta": {
+      "title": "Events & Webinars | Eden Datawize",
+      "description": "Browse upcoming webinars and events organised by Eden Datawize."
+    },
+    "empty": "[To be completed: upcoming events and webinars]",
+    "register": "Register for this event"
+  }
+}

@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  /* Brand palette — extracted from the Eden Datawize logo */
+  --color-navy-950: #031B3F;
+  --color-navy-900: #0A2A54;
+  --color-navy-800: #10233F;
+  --color-data-blue: #0589C7;
+  --color-data-blue-light: #4FB3E0;
+  --color-turquoise: #16B6A4;
+  --color-turquoise-light: #5FD4C4;
+  --color-green: #67B82E;
+  --color-green-light: #8FD457;
+  --color-surface: #F7FAFC;
+  --color-white: #FFFFFF;
+  --color-ink: #10233F;
+  --color-ink-soft: #5E6B7A;
+  --color-line: #DCE5EC;
+  --color-success: #2E9E5B;
+  --color-warning: #E6A23C;
+  --color-danger: #D64545;
+
+  --font-display: "Plus Jakarta Sans", "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --shadow-card: 0 1px 2px rgba(3, 27, 63, 0.04), 0 8px 24px -12px rgba(3, 27, 63, 0.16);
+  --shadow-card-hover: 0 4px 10px rgba(3, 27, 63, 0.06), 0 16px 36px -14px rgba(3, 27, 63, 0.22);
+
+  --animate-fade-up: fade-up 0.5s ease-out both;
+  --animate-marquee: marquee 40s linear infinite;
+
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-surface text-ink font-sans antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+  h1, h2, h3, h4 {
+    @apply font-display text-navy-950;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-data-blue);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .bg-brand-gradient {
+    background-image: linear-gradient(120deg, var(--color-navy-950) 0%, var(--color-data-blue) 55%, var(--color-turquoise) 100%);
+  }
+  .bg-brand-gradient-soft {
+    background-image: linear-gradient(135deg, color-mix(in srgb, var(--color-data-blue) 12%, white) 0%, color-mix(in srgb, var(--color-turquoise) 10%, white) 100%);
+  }
+  .text-gradient-brand {
+    background-image: linear-gradient(90deg, var(--color-data-blue), var(--color-turquoise));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .pause-on-hover:hover {
+    animation-play-state: paused;
+  }
+}

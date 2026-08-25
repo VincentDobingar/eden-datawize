@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "title": "Corporate Data Solutions for Companies, NGOs & Institutions | Eden Datawize",
+    "description": "Tailored training in Data Analytics, Power BI, Business Intelligence, MEAL and monitoring-evaluation for companies, NGOs, institutions and international organisations across Africa."
+  },
+  "hero": {
+    "title": "Upskill your organisation in data",
+    "description": "Eden Datawize designs tailored training programmes for companies, NGOs, public institutions, educational institutions and international organisations.",
+    "cta": "Request a quote"
+  },
+  "audiences": {
+    "title": "Who we support",
+    "items": {
+      "companies": "Companies",
+      "ngos": "NGOs",
+      "public": "Public administrations and institutions",
+      "education": "Educational institutions",
+      "international": "International organisations"
+    }
+  },
+  "offerings": {
+    "title": "Our services",
+    "description": "Training and support designed around your data challenges.",
+    "items": {
+      "custom": { "title": "Tailored training", "description": "A programme built around your goals and your sector." },
+      "intraCompany": { "title": "In-house training", "description": "Dedicated sessions for your teams, on-site or online." },
+      "upskilling": { "title": "Upskilling", "description": "Progressive learning paths to strengthen your teams sustainably." },
+      "analytics": { "title": "Data Analytics", "description": "Analysing and leveraging your data for decision-making." },
+      "powerbi": { "title": "Power BI", "description": "Designing high-performing reports and data models." },
+      "dashboards": { "title": "Dashboards", "description": "Clear steering tools for your key indicators." },
+      "bi": { "title": "Business Intelligence", "description": "Architecture and governance of your decision-making data." },
+      "dataQuality": { "title": "Data quality", "description": "Methods and tools to make your data more reliable." },
+      "automation": { "title": "Reporting automation", "description": "Save time with automated, reliable reports." },
+      "statistics": { "title": "Statistical analysis", "description": "Rigorous methods to interpret your data." },
+      "meal": { "title": "MEAL", "description": "Monitoring, evaluation, accountability and learning for your projects." },
+      "evaluation": { "title": "Monitoring & evaluation", "description": "Setting up robust monitoring and evaluation systems." },
+      "strategy": { "title": "Data strategy consulting", "description": "Support to structure your data roadmap." },
+      "teamSupport": { "title": "Team support", "description": "Ongoing support for your teams in the field." },
+      "coaching": { "title": "Coaching", "description": "One-on-one support for your key staff." }
+    }
+  },
+  "form": {
+    "title": "Request a quote",
+    "description": "Describe your needs and our team will get back to you quickly with a tailored proposal.",
+    "organizationName": "Organisation name",
+    "sector": "Industry / sector",
+    "contactName": "Contact name",
+    "position": "Position",
+    "need": "Training need",
+    "needPlaceholder": "Describe your need, your goals...",
+    "participants": "Number of participants",
+    "skillsNeeded": "Skills needed",
+    "preferredFormat": "Preferred format",
+    "preferredLanguage": "Preferred language",
+    "timeline": "Preferred timeline",
+    "budget": "Indicative budget (optional)",
+    "attachment": "Attachment (optional)",
+    "comments": "Comments",
+    "submit": "Send request"
+  }
+}

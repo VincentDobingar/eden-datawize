@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "title": "Our Trainers | Eden Datawize",
+    "description": "Meet the expert trainers at Eden Datawize: data, statistics and Business Intelligence practitioners across Africa."
+  },
+  "hero": {
+    "title": "Our trainers",
+    "description": "African experts who combine professional practice and teaching skills, for learning grounded in real-world experience."
+  },
+  "card": {
+    "specialties": "Specialties",
+    "experience": "Experience",
+    "languages": "Languages",
+    "courses": "Courses taught",
+    "certifications": "Certifications"
+  },
+  "empty": "[To be completed: trainer profiles validated by Eden Datawize]"
+}

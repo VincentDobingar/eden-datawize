@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "title": "About Eden Datawize | Pan-African Data Training",
+    "description": "Discover the mission, vision and values of Eden Datawize, a pan-African data training organisation based in Chad, with a presence in Rwanda."
+  },
+  "hero": {
+    "title": "About Eden Datawize",
+    "description": "A pan-African organisation dedicated to training, support and skills development in data."
+  },
+  "story": {
+    "title": "Our story",
+    "body": "[To be completed: detailed history of Eden Datawize]"
+  },
+  "mission": {
+    "title": "Our mission",
+    "body": "Train professionals, students and organisations across Africa in essential data skills, turning information into useful decisions."
+  },
+  "vision": {
+    "title": "Our vision",
+    "body": "To make Eden Datawize a pan-African reference for data training and expertise, serving the continent's development."
+  },
+  "values": {
+    "title": "Our values",
+    "items": {
+      "excellence": { "title": "Excellence", "description": "A high standard of pedagogical and professional rigour." },
+      "impact": { "title": "Impact", "description": "Skills that are directly applicable in the field." },
+      "accessibility": { "title": "Accessibility", "description": "Training designed to reach as many people as possible." },
+      "integrity": { "title": "Integrity", "description": "Transparency and rigour in everything we do." }
+    }
+  },
+  "approach": {
+    "title": "Our teaching approach",
+    "body": "A practical pedagogy built on real cases, hands-on projects and personalised support, both in person and online."
+  },
+  "panafrican": {
+    "title": "A pan-African ambition",
+    "body": "Eden Datawize is anchored in Chad and is growing its presence in Rwanda, with the ambition to serve learners and organisations across Africa.",
+    "chad": { "title": "Chad", "description": "Eden Datawize's primary market and home base." },
+    "rwanda": { "title": "Rwanda", "description": "Second priority market, under active development." },
+    "africa": { "title": "Africa", "description": "A pan-African calling carried by our online courses." }
+  },
+  "commitments": {
+    "title": "Our commitments",
+    "employability": { "title": "Employability", "description": "Skills sought after by employers and organisations." },
+    "inclusion": { "title": "Inclusion", "description": "Access to data training for every profile and every background." }
+  },
+  "team": {
+    "title": "Our team",
+    "empty": "[To be completed: Eden Datawize team profiles]"
+  },
+  "partners": {
+    "title": "Our partners",
+    "empty": "[To be completed: list of validated partners]"
+  }
+}
