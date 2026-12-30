@@ -35,12 +35,20 @@ export async function initiatePayment(enrollmentId: string) {
   return { paymentId: payment.id, providerRef: result.providerRef, instructions: result.instructions }
 }
 
+/**
+ * Providers whose parseWebhook() really checks who sent the event. The others must stay out of this
+ * list: the stub has no signature, and the MTN MoMo and GIMACPAY ones are not verified yet, so
+ * anyone could call their public webhook and mark a payment as paid. Until then their outcomes are
+ * confirmed by an admin through simulatePayment() below.
+ */
+const VERIFIED_WEBHOOKS = new Set(['paypal', 'paypack'])
+
 export async function handleWebhook(providerKey: string, body: unknown, ctx: WebhookContext) {
   const provider = getProviderByKey(providerKey)
-  if (!provider) throw Errors.notFound('Unknown payment provider.')
+  if (!provider || !VERIFIED_WEBHOOKS.has(provider.key)) throw Errors.notFound('Unknown payment provider.')
 
   const event = await provider.parseWebhook(body, ctx)
-  return reconcile(event)
+  return reconcile(event, provider.key)
 }
 
 /**
@@ -49,8 +57,8 @@ export async function handleWebhook(providerKey: string, body: unknown, ctx: Web
  * parseWebhook (which would otherwise require a real signature/shape for paypal/paypack/gimacpay —
  * the whole point of the admin simulate tool is to force an outcome without a real webhook).
  */
-async function reconcile(event: WebhookEvent) {
-  const payment = await prisma.payment.findFirst({ where: { providerRef: event.providerRef } })
+async function reconcile(event: WebhookEvent, provider: string | null) {
+  const payment = await prisma.payment.findFirst({ where: { provider, providerRef: event.providerRef } })
   if (!payment) throw Errors.notFound('Payment not found for this provider reference.')
 
   // Idempotency: real providers retry webhooks — a payment already in a terminal state is a no-op.
@@ -92,5 +100,5 @@ export async function simulatePayment(paymentId: string, status: 'PAID' | 'FAILE
   if (!payment) throw Errors.notFound('Payment not found.')
   if (!payment.providerRef) throw Errors.badRequest('This payment has no provider reference yet.')
 
-  return reconcile({ providerRef: payment.providerRef, status, raw: { simulated: true, status } })
+  return reconcile({ providerRef: payment.providerRef, status, raw: { simulated: true, status } }, payment.provider)
 }
